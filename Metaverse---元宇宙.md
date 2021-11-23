@@ -15,6 +15,13 @@
 - 人工智能
 
 # 元宇宙的七个层级
+- 体验（Experience）；
+- 发现（Discovery）；
+- 创作者经济（Creator economy）；
+- 空间计算（Spatial Computing）；
+- 去中心化（Decentralizition）；
+- 人机交互（Human Interface）；
+- 基础设施（Infrastructure）
 ![](https://pic4.zhimg.com/80/v2-dbad2cc2138607101a7d12aa02253377_720w.jpg)
 
 # 参考

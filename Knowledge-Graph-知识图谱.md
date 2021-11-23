@@ -8,6 +8,13 @@
 1. RDF: RDF(Resource Description Framework)，即资源描述框架，其本质是一个数据模型（Data Model）。RDF形式上表示为SPO(Subject-Predicate-Object)三元组，有时候也称为一条语句（statement），知识图谱中我们也称其为一条知识。
 
 # 知识图谱构建流程
+- 知识体系构建、
+- 知识获取、
+- 知识融合、
+- 知识存储和检索、
+- 知识推理、
+- 知识应用
+
 ![](http://image.woshipm.com/wp-files/2019/09/FjJbglm3KlOVp40yHnwB.png)
 
 # 参考

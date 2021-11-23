@@ -23,7 +23,7 @@ RDF(Resource Description Framework)，即资源描述框架，其本质是一个
 
 ![](http://image.woshipm.com/wp-files/2019/09/FjJbglm3KlOVp40yHnwB.png)
 
-## 数据存储
+### 数据存储
 目前知识图谱大多是基于图的数据结构，存储方式通常采用RDF格式存储和图数据库（Graph Database），前者例如Google开放的Freebase知识图谱，后者例如开源图数据库Neo4j。
 
 # 参考

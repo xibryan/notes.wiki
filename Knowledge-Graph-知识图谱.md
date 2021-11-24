@@ -24,6 +24,7 @@ RDF(Resource Description Framework)，即资源描述框架，其本质是一个
 ![](http://image.woshipm.com/wp-files/2019/09/FjJbglm3KlOVp40yHnwB.png)
 
 全家桶：
+
 ![](https://pica.zhimg.com/80/v2-67851453bdf156bfdfb92863455187ba_720w.jpg?source=1940ef5c)
 
 ### 数据存储

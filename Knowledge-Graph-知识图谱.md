@@ -14,11 +14,11 @@ RDF(Resource Description Framework)，即资源描述框架，其本质是一个
 > 3. 陈述：一条陈述包含三个部分，通常称之为RDF三元组（主题：被描述的资源，谓词：可以表示主体的属性，也可以表示主语和宾语之间的关系，宾语：属性值）。
 
 # 知识图谱构建流程
-- 知识体系构建、
-- 知识获取、
-- 知识融合、
-- 知识存储和检索、
-- 知识推理、
+- 知识体系构建
+- 知识获取
+- 知识融合
+- 知识存储和检索
+- 知识推理
 - 知识应用
 
 ![](http://image.woshipm.com/wp-files/2019/09/FjJbglm3KlOVp40yHnwB.png)
@@ -37,9 +37,9 @@ RDF(Resource Description Framework)，即资源描述框架，其本质是一个
 目前知识图谱大多是基于图的数据结构，存储方式通常采用RDF格式存储和图数据库（Graph Database），前者例如Google开放的Freebase知识图谱，后者例如开源图数据库Neo4j。
 
 # 常见的知识库
-1. Freebase, 
-2. Wikidata, 
-3. Yago, 
+1. Freebase
+2. Wikidata 
+3. Yago
 4. DBPedia
 
 # 参考

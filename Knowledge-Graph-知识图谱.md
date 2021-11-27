@@ -67,3 +67,5 @@ RDF三元组数据库:
 2. [知识图谱-给AI装个大脑](https://zhuanlan.zhihu.com/knowledgegraph)
 3. [RDF 和 SPARQL 初探：以维基数据为例](https://www.ruanyifeng.com/blog/2020/02/sparql.html)
 4. [【知识图谱】知识图谱（一）—— 综述](https://zhuanlan.zhihu.com/p/352088232)
+5. [awesome-knowledge-graph](https://github.com/husthuke/awesome-knowledge-graph)
+6. [知识图谱 - 知乎话题](https://www.zhihu.com/topic/19838204/hot)

@@ -41,6 +41,21 @@ RDF查询语言： SPARQL
 ### 数据存储
 目前知识图谱大多是基于图的数据结构，存储方式通常采用RDF格式存储和图数据库（Graph Database），前者例如Google开放的Freebase知识图谱，后者例如开源图数据库Neo4j。
 
+RDF三元组数据库:
+1. Jena
+2. RDF4J
+3. RDF-3X
+4. gStore
+5. Virtuoso
+6. AllegroGraph
+7. GraphDB
+8. BlazeGraph
+
+图数据库：
+1. Neo4j
+2. Nebula
+3. JanusGraph
+
 # 常见的知识库
 1. Freebase
 2. Wikidata 

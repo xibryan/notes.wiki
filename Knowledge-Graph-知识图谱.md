@@ -5,13 +5,18 @@
 > 任何一个学科，重要的不是静态的知识本身，而是建立知其然（Framework），知其所以然（Rationale），最后到知未然（Insights）。最重要的便是产生insights，因拥有洞察而知关键所在，所以能预测未来的走向，不人云亦云。
 
 # 概念
-1. RDF: 资源（resource）、谓词（predicate）以及陈述（statements）
 
 RDF(Resource Description Framework)，即资源描述框架，其本质是一个数据模型（Data Model）。RDF形式上表示为SPO(Subject-Predicate-Object)三元组，有时候也称为一条语句（statement），知识图谱中我们也称其为一条知识。
+
+RDF查询语言： SPARQL
+
+1. RDF: 资源（resource）、谓词（predicate）以及陈述（statements）
 
 > 1. 资源：能够使用RDF表示的对象称之为资源，包括互联网上的实体、事件和概念等；
 > 2. 谓词：谓词主要描述资源本身的特征和资源之间的关系；
 > 3. 陈述：一条陈述包含三个部分，通常称之为RDF三元组（主题：被描述的资源，谓词：可以表示主体的属性，也可以表示主语和宾语之间的关系，宾语：属性值）。
+
+
 
 # 知识图谱构建流程
 - 知识体系构建
@@ -45,3 +50,4 @@ RDF(Resource Description Framework)，即资源描述框架，其本质是一个
 # 参考
 1. [知识图谱怎样入门？](https://www.zhihu.com/question/52368821/answer/138745422)
 2. [知识图谱-给AI装个大脑](https://zhuanlan.zhihu.com/knowledgegraph)
+3. [RDF 和 SPARQL 初探：以维基数据为例](https://www.ruanyifeng.com/blog/2020/02/sparql.html)

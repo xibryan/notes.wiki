@@ -63,7 +63,8 @@ RDF三元组数据库:
 4. DBPedia
 
 # 知识图谱的应用
-1. 
+1. 推荐系统
+2. 精准营销
 
 # 参考
 1. [知识图谱怎样入门？](https://www.zhihu.com/question/52368821/answer/138745422)

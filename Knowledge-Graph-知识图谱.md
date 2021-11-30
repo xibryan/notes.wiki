@@ -74,3 +74,4 @@ RDF三元组数据库:
 4. [【知识图谱】知识图谱（一）—— 综述](https://zhuanlan.zhihu.com/p/352088232)
 5. [awesome-knowledge-graph](https://github.com/husthuke/awesome-knowledge-graph)
 6. [知识图谱 - 知乎话题](https://www.zhihu.com/topic/19838204/hot)
+7. [知识图谱关键技术与应用案例 (gitbook.cn)](https://gitbook.cn/books/5b84f59424d25b4e69266b5b/index.html)

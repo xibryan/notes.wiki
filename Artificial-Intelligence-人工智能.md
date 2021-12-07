@@ -49,4 +49,5 @@
 2. TensorFlow
 
 # 学习资料
-1. 
+1. [An Introduction to Statistical Learning](https://www.statlearning.com)
+2. 

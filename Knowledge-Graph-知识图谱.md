@@ -21,9 +21,27 @@ RDF查询语言： SPARQL
 # 知识图谱构建流程
 - 知识体系构建
 - 知识获取
+    - DeepDive：
+        - DeepDive (stanford.edu)
+        - HazyResearch/deepdive: DeepDive (github.com)
 - 知识融合
 - 知识存储和检索
+
+    - 知识图谱两种主要图数据模型为RDF图和属性图。
+
+    一旦构建了上述知识图谱的数据模型之后，就可以使用知识图谱查询语言进行查询操作。
+    1. RDF图对应SPARQL语言
+    2. 属性图对应Cypher和Gremlin
+
 - 知识推理
+    - 基于符号的推理
+    - 基于OWL本体的推理
+        - Jena
+    - 基于图的方法（PRA算法）
+    - 基于分布式知识语义表示的方法（Trans系列模型）
+        - TransE 
+        - TransR 
+    - 基于深度学习的推理
 - 知识应用
 
 ![](http://image.woshipm.com/wp-files/2019/09/FjJbglm3KlOVp40yHnwB.png)

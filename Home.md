@@ -12,4 +12,4 @@ Welcome to the notes wiki!
 
 # 人工智能
 ## 知识图谱
-- [Artificial Intelligence 人工智能](Artificial Intelligence 人工智能)
+- [Artificial Intelligence 人工智能](Artificial-Intelligence-人工智能)

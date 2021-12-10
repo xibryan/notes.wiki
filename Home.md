@@ -5,10 +5,10 @@ Welcome to the notes wiki!
 - [Hadoop](Hadoop)
 
 ## 云原生
-- [Cloud Native 云原生](Cloud Native 云原生)
+- [Cloud Native 云原生](Cloud-Native-云原生)
 
 ## 数据湖
-- [Data Lake 数据湖](Data Lake 数据湖)
+- [Data Lake 数据湖](Data-Lake-数据湖)
 
 # 人工智能
 ## 知识图谱

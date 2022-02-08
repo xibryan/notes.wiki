@@ -8,15 +8,14 @@
 
 RDF(Resource Description Framework)，即资源描述框架，其本质是一个数据模型（Data Model）。RDF形式上表示为SPO(Subject-Predicate-Object)三元组，有时候也称为一条语句（statement），知识图谱中我们也称其为一条知识。
 
-RDF查询语言： SPARQL
-
 1. RDF: 资源（resource）、谓词（predicate）以及陈述（statements）
 
 > 1. 资源：能够使用RDF表示的对象称之为资源，包括互联网上的实体、事件和概念等；
 > 2. 谓词：谓词主要描述资源本身的特征和资源之间的关系；
 > 3. 陈述：一条陈述包含三个部分，通常称之为RDF三元组（主题：被描述的资源，谓词：可以表示主体的属性，也可以表示主语和宾语之间的关系，宾语：属性值）。
 
-
+2. RDFS
+3. OWL
 
 # 知识图谱构建流程
 - 知识体系构建

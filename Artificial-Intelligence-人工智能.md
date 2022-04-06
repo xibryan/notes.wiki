@@ -22,7 +22,7 @@
     - KNN(Logistic回归)/最大近邻
     - 朴素贝叶斯
     - 判决树/决策树
-    - SVM/支持向量机
+    - SVM(Support Vector Machine)/支持向量机
     - k-means聚类
 - 神经网络
     - ANN: (人工神经网络)  Artificial Neural Networks

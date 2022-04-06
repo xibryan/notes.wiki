@@ -16,20 +16,20 @@
 
 # 算法
 1. 人工智能
+- 传统机器学习算法
     - 线性回归
-    - 梯度下降
-    - 判决树/决策树
-    - 逻辑回归
-    - 神经网络
-        - ANN: (人工神经网络)  Artificial Neural Networks
-        - CNN（卷积神经网络）
-        - RNN（循环神经网络）
-        - DNN（深度神经网络）Deep Neural Networks
-        - DLNN（Deep Learning Neural Network） 
-    - 支持向量机
+    - Logistic回归/逻辑回归
+    - KNN(Logistic回归)/最大近邻
     - 朴素贝叶斯
-    - 聚类
-        - k-means
+    - 判决树/决策树
+    - SVM/支持向量机
+    - k-means聚类
+- 神经网络
+    - ANN: (人工神经网络)  Artificial Neural Networks
+    - CNN（卷积神经网络）
+    - RNN（循环神经网络）
+    - DNN（深度神经网络）Deep Neural Networks
+    - DLNN（Deep Learning Neural Network）
     
 2. 机器学习
         

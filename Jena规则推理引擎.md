@@ -282,3 +282,7 @@ do not "pollute" the inference results.</div>
 [demo: (?a ?p ?b) (?b ?p ?c)
     -> (?a ?p ?c) print(?a)]
 ```
+
+## 1.4 RDFS、OWL规则引擎的规则文件
+- jena-core/src/main/resources/etc/rdfs.rules
+- jena-core/src/main/resources/etc/owl.rules

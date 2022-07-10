@@ -2,3 +2,21 @@
 ```
 mvn -s ./settings.xml install:install-file -Dfile=./com.microsoft.z3.jar -DgroupId=com.microsoft -DartifactId=com.microsoft.z3 -Dversion=4.8.17 -Dpackaging=jar
 ```
+
+2. 国内镜像
+
+- 阿里云
+
+阿里云官方镜像站： https://developer.aliyun.com/mirror/?spm=a2c6h.12883283.J_5404914170.29.2a614307rfly4p
+
+maven镜像： https://developer.aliyun.com/mvn/guide?spm=a2c6h.13651104.0.0.255e36a4n2LgB1
+
+maven配置指南：
+```
+<mirror>
+  <id>aliyunmaven</id>
+  <mirrorOf>*</mirrorOf>
+  <name>阿里云公共仓库</name>
+  <url>https://maven.aliyun.com/repository/public</url>
+</mirror>
+```

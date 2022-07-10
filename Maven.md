@@ -20,3 +20,31 @@ maven配置指南：
   <url>https://maven.aliyun.com/repository/public</url>
 </mirror>
 ```
+
+3. pom文件中可以配置repositories、pluginRepositories每个工程都可以控制自己的仓库地址：
+
+```
+  <repositories>
+    <repository>
+      <releases>
+        <enabled>false</enabled>
+        <updatePolicy>always</updatePolicy>
+        <checksumPolicy>warn</checksumPolicy>
+      </releases>
+      <snapshots>
+        <enabled>true</enabled>
+        <updatePolicy>never</updatePolicy>
+        <checksumPolicy>fail</checksumPolicy>
+      </snapshots>
+      <name>Nexus Snapshots</name>
+      <id>snapshots-repo</id>
+      <url>https://oss.sonatype.org/content/repositories/snapshots</url>
+      <layout>default</layout>
+    </repository>
+  </repositories>
+  <pluginRepositories>
+    ...
+  </pluginRepositories>
+```
+
+也可以在profiles中配置repositories、pluginRepositories，在不同的profile中配置不同的仓库。

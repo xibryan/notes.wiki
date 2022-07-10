@@ -5,7 +5,7 @@
 
 ![image](https://user-images.githubusercontent.com/3371902/178138314-fe95e504-8bdb-4d6d-a758-dd6f08fb6afa.png)
 
-1. 调用overlord接口创建supervisor
+	1. 调用overlord接口创建supervisor
 	rest接口：POST [https://{{ip}}:26203/druid/indexer/v1/supervisor](https://%7B%7Bip%7D%7D:26203/druid/indexer/v1/supervisor)
 	代码入口：org.apache.druid.indexing.overlord.supervisor.SupervisorResource#specPost
 	流程：SupervisorResource.specPost -> SupervisorManager.createOrUpdateAndStartSupervisor -> SupervisorManager.createAndStartSupervisorInternal -> SeekableStreamSupervisor.start

@@ -48,3 +48,7 @@ maven配置指南：
 ```
 
 也可以在profiles中配置repositories、pluginRepositories，在不同的profile中配置不同的仓库。
+
+4. maven插件
+- 源码发布插件： maven-source-plugin
+- 工程打包插件： maven-assembly-plugin

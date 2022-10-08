@@ -11,6 +11,23 @@ Report statistics for Linux tasks
 
 pidstat -d 1 查看进程IO
 
+### sudo 
+
+**配置文件**
+
+路径： /etc/sudoers
+
+格式：
+
+	授权用户/组 主机=[(切换到哪些用户或组)] [是否需要输入密码验证] 命令1, [(字段3)] [字段4] 命令2, …
+	
+	如：
+	ossuser ALL=(root) NOPASSWD:/opt/sudobin/pkgscript.sh
+	
+**命令**
+
+sudo -l ：查看当前用户可以执行的sudo命令
+
 ## 网络管理
 
 #### ip命令

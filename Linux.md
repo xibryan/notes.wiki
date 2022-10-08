@@ -1,4 +1,16 @@
 # 常用命令
+
+## 系统管理
+### iotop
+
+查看各个进程的io情况，类似于top命令
+
+### pidstat
+
+Report statistics for Linux tasks
+
+pidstat -d 1 查看进程IO
+
 ## 网络管理
 
 #### ip命令
@@ -20,6 +32,12 @@ ip命令和ifconfig类似，但功能更强大，并旨在取代后者。ip命�
 > ip route help
 
 参考： https://linux.cn/article-3144-1.html
+
+### iperf
+
+测试两个节点间的带宽
+
+## 文本编辑
 
 #### vi命令
 **配置：**
